@@ -1,0 +1,5 @@
+operation,n,list_ms,deque_or_ll_ms,ratio
+queue: pop(0) vs popleft,10000,3.74,0.19,19.3
+prepend: insert(0) vs ll_prepend,10000,11.84,0.7,16.8
+queue: pop(0) vs popleft,100000,578.83,1.78,324.4
+prepend: insert(0) vs ll_prepend,100000,1160.95,7.37,157.6
